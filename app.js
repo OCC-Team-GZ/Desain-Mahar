@@ -2,6 +2,7 @@
 const products = [
   // ORNAMENT
   { name: "Wayang Arjuna & Shinta", cat: "Ornament", slug: "Wayang-Arjuna-Shinta" },
+  { name: "PCX 160", cat: "Ornament", slug: "PCX 160" },
   { name: "Ornament-Awan", cat: "Ornament", slug: "Ornament-Awan" },
   { name: "2 EURO", cat: "Ornament", slug: "2-Euro" },
   { name: "Ondel - Ondel", cat: "Ornament", slug: "Ondel-Ondel" },
